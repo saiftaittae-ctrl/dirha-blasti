@@ -1,0 +1,6 @@
+{
+  "name": "DIRHA BLASTI – ديرها بلاصتي",
+  "description": "مساعد شخصي ذكي يعمل بالذكاء الاصطناعي لتنفيذ المهام وتنظيم اليوم والبحث والكتابة والأتمتة بالعربية والدارجة المغربية والفرنسية والإنجليزية.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

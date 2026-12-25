@@ -1,0 +1,1231 @@
+{
+  "tasks": [
+    {
+      "id": "tsk_066c7e8722",
+      "title": "مراجعة البريد الإلكتروني الصباحي والرد على الرسائل المستعجلة",
+      "dueTime": "09:30",
+      "category": "work",
+      "priority": "high",
+      "status": "pending",
+      "notes": "التركيز على رسائل العملاء والفواتير",
+      "createdAt": "2026-12-24T17:25:47.377Z"
+    },
+    {
+      "id": "tsk_0136cc02b2",
+      "title": "تحديث عرض المشروع الأسبوعي",
+      "dueTime": "13:00",
+      "category": "work",
+      "priority": "medium",
+      "status": "in_progress",
+      "notes": "إضافة ملخص النتائج والخطوات القادمة",
+      "createdAt": "2026-12-24T17:25:47.377Z"
+    },
+    {
+      "id": "tsk_b0447cf8c0",
+      "title": "حصة مشي أو رياضة خفيفة (30 دقيقة)",
+      "dueTime": "18:30",
+      "category": "health",
+      "priority": "medium",
+      "status": "pending",
+      "createdAt": "2026-12-24T17:25:47.377Z"
+    },
+    {
+      "id": "tsk_b40680b432",
+      "title": "ترتيب ملاحظات الاجتماع السابق",
+      "dueTime": "08:45",
+      "category": "work",
+      "priority": "low",
+      "status": "completed",
+      "createdAt": "2026-12-24T17:25:47.377Z",
+      "completedAt": "2026-12-24T17:25:47.377Z"
+    }
+  ],
+  "drafts": [
+    {
+      "id": "drf_520a571698",
+      "type": "email",
+      "title": "تأكيد موعد اجتماع مع الفريق",
+      "recipient": "team@example.com",
+      "subject": "تأكيد اجتماع المتابعة الأسبوعي",
+      "body": "السلام عليكم ورحمة الله،\n\nأود تأكيد موعد اجتماعنا الأسبوعي غداً على الساعة العاشرة صباحاً لمراجعة تقدم المهام الجارية وتحديد أولويات الأسبوع القادم.\n\nيرجى مشاركة أي نقاط إضافية تودون طرحها قبل الاجتماع.\n\nمع خالص التحية.",
+      "language": "ar",
+      "status": "draft",
+      "createdAt": "2026-12-24T17:25:47.377Z",
+      "updatedAt": "2026-12-24T17:25:47.377Z"
+    }
+  ],
+  "memories": [
+    {
+      "id": "mem_c03d437862",
+      "key": "أسلوب الرد",
+      "value": "مختصر، عملي، ومرتب بخطوات واضحة",
+      "category": "communication",
+      "createdAt": "2026-12-24T17:25:47.377Z"
+    },
+    {
+      "id": "mem_3965b6e84f",
+      "key": "ساعات العمل المفضلة",
+      "value": "من 09:00 إلى 18:00 مع استراحة قصيرة في 13:00",
+      "category": "schedule",
+      "createdAt": "2026-12-24T17:25:47.377Z"
+    }
+  ],
+  "automations": [
+    {
+      "id": "aut_17568fe7bc",
+      "name": "ملخص الصباح وتنظيم اليوم",
+      "description": "يراجع المهام المعلقة ويرتبها حسب الأولوية كل صباح.",
+      "schedule": "يومياً · 08:30",
+      "intervalMinutes": 1440,
+      "prompt": "راجع مهامي المعلقة الحالية ورتبها حسب الأولوية مع اقتراح خطة مركزة لليوم.",
+      "enabled": false,
+      "createdAt": "2026-12-24T17:25:47.377Z"
+    },
+    {
+      "id": "aut_1982b26df2",
+      "name": "مراجعة المساء وتصفية المهام",
+      "description": "يلخص ما أُنجز اليوم وينقل المهام غير المكتملة للأولوية.",
+      "schedule": "يومياً · 20:00",
+      "intervalMinutes": 1440,
+      "prompt": "لخص لي المهام التي أنجزتها اليوم وما تبقى معلقاً مع نصيحة سريعة لغد.",
+      "enabled": false,
+      "createdAt": "2026-12-24T17:25:47.377Z"
+    }
+  ],
+  "files": [
+    {
+      "id": "fil_2b90633ccf",
+      "name": "خطة-العمل-2026.pdf",
+      "folder": "العمل",
+      "mimeType": "application/pdf",
+      "sizeLabel": "1.4 MB",
+      "updatedAt": "2026-12-24T17:25:47.377Z"
+    },
+    {
+      "id": "fil_1183053b7c",
+      "name": "فاتورة-الإنترنت-دجنبر.pdf",
+      "folder": "غير مصنف",
+      "mimeType": "application/pdf",
+      "sizeLabel": "320 KB",
+      "updatedAt": "2026-12-24T17:25:47.377Z"
+    },
+    {
+      "id": "fil_623245fac5",
+      "name": "ملاحظات-الاجتماع.txt",
+      "folder": "العمل",
+      "mimeType": "text/plain",
+      "sizeLabel": "18 KB",
+      "updatedAt": "2026-12-24T17:25:47.377Z"
+    },
+    {
+      "id": "fil_b182294e3d",
+      "name": "وصفة-صحية-سريعة.png",
+      "folder": "غير مصنف",
+      "mimeType": "image/png",
+      "sizeLabel": "2.1 MB",
+      "updatedAt": "2026-12-24T17:25:47.377Z"
+    }
+  ],
+  "apps": [
+    {
+      "id": "app_ccb771c354",
+      "name": "البريد الإلكتروني",
+      "group": "العمل",
+      "pinned": true,
+      "muted": false
+    },
+    {
+      "id": "app_60d2e953f7",
+      "name": "التقويم",
+      "group": "العمل",
+      "pinned": true,
+      "muted": false
+    },
+    {
+      "id": "app_dc9c894109",
+      "name": "الملاحظات",
+      "group": "الإنتاجية",
+      "pinned": true,
+      "muted": false
+    },
+    {
+      "id": "app_cf96eb63dd",
+      "name": "الرسائل",
+      "group": "التواصل",
+      "pinned": false,
+      "muted": false
+    },
+    {
+      "id": "app_fa23b63b12",
+      "name": "الأخبار",
+      "group": "القراءة",
+      "pinned": false,
+      "muted": true
+    }
+  ],
+  "permissions": {
+    "files": true,
+    "settings": true,
+    "apps": true,
+    "notifications": true,
+    "autoApproveMemory": false
+  },
+  "settings": {
+    "doNotDisturb": false,
+    "focusMode": false,
+    "batterySaver": false,
+    "notificationsEnabled": true,
+    "autoVoiceReply": true
+  },
+  "approvals": [],
+  "logs": [
+    {
+      "id": "log_20eb958580",
+      "category": "tool",
+      "action": "دمج مقاطع صوتية بـ FFmpeg",
+      "details": "test-merge (2.6s)",
+      "status": "success",
+      "timestamp": "2026-12-24T18:30:51.810Z"
+    },
+    {
+      "id": "log_3c19def14a",
+      "category": "tool",
+      "action": "قص ملف صوتي بـ FFmpeg",
+      "details": "tone_a (1.1s)",
+      "status": "success",
+      "timestamp": "2026-12-24T18:30:51.451Z"
+    },
+    {
+      "id": "log_27c39bf268",
+      "category": "tool",
+      "action": "تنظيف وتحسين الصوت بـ FFmpeg",
+      "details": "tone_b.wav (1.5s)",
+      "status": "success",
+      "timestamp": "2026-12-24T18:30:51.115Z"
+    },
+    {
+      "id": "log_24fa017044",
+      "category": "tool",
+      "action": "رفع ملف صوتي للاستوديو",
+      "details": "tone_a.wav (2s)",
+      "status": "success",
+      "timestamp": "2026-12-24T18:30:50.679Z"
+    },
+    {
+      "id": "log_0eda2582e8",
+      "category": "system",
+      "action": "فشل توليد الصوت",
+      "details": "لن يتم إرسال طلب مدفوع إلى OpenAI دون تأكيد صريح منك.",
+      "status": "error",
+      "timestamp": "2026-12-24T18:30:28.788Z"
+    },
+    {
+      "id": "log_3d12448ae2",
+      "category": "tool",
+      "action": "رفع ملف صوتي للاستوديو",
+      "details": "tone_a.wav (2s)",
+      "status": "success",
+      "timestamp": "2026-12-24T18:30:20.357Z"
+    },
+    {
+      "id": "log_a1c72d96e7",
+      "category": "system",
+      "action": "فشل توليد الصوت",
+      "details": "مفتاح ELEVENLABS_API_KEY غير مهيأ على الخادم.",
+      "status": "error",
+      "timestamp": "2026-12-24T18:30:16.925Z"
+    },
+    {
+      "id": "log_61e7757625",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "سلام، جاوبني بجملة وحدة قصيرة بالدارجة",
+      "status": "info",
+      "timestamp": "2026-12-24T18:19:57.612Z"
+    },
+    {
+      "id": "log_a85aa9e438",
+      "category": "tool",
+      "action": "تنظيف وتحسين الصوت بـ FFmpeg",
+      "details": "noisy_test.wav (1.5s)",
+      "status": "success",
+      "timestamp": "2026-12-24T18:19:57.349Z"
+    },
+    {
+      "id": "log_35ea93519c",
+      "category": "tool",
+      "action": "بدء تصدير فيديو HD",
+      "details": "reels · 1080p (2 مقاطع)",
+      "status": "info",
+      "timestamp": "2026-12-24T18:09:44.936Z"
+    },
+    {
+      "id": "log_adf4f7a44f",
+      "category": "tool",
+      "action": "مونتاج تلقائي بالذكاء الاصطناعي",
+      "details": "عدّل ليا هاد الفيديو وخليه احترافي",
+      "status": "success",
+      "timestamp": "2026-12-24T18:09:25.520Z"
+    },
+    {
+      "id": "log_3910d0004d",
+      "category": "tool",
+      "action": "رفع فيديو للمونتاج",
+      "details": "8461.mp4 (37.15s · 1280x720)",
+      "status": "success",
+      "timestamp": "2026-12-24T18:09:09.923Z"
+    },
+    {
+      "id": "log_28179d96ea",
+      "category": "tool",
+      "action": "مونتاج تلقائي بالذكاء الاصطناعي",
+      "details": "عدّل ليا هاد الفيديو وخليه احترافي",
+      "status": "success",
+      "timestamp": "2026-12-24T18:08:39.499Z"
+    },
+    {
+      "id": "log_bef5e4fabd",
+      "category": "tool",
+      "action": "رفع فيديو للمونتاج",
+      "details": "8456.mp4 (10.03s · 640x360)",
+      "status": "success",
+      "timestamp": "2026-12-24T18:08:31.684Z"
+    },
+    {
+      "id": "log_59d6d9f1f0",
+      "category": "tool",
+      "action": "اكتمل تصدير فيديو HD",
+      "details": "dirha-edit-exp_8b1c1f59d9.mp4 (46.23s)",
+      "status": "success",
+      "timestamp": "2026-12-24T18:06:59.895Z"
+    },
+    {
+      "id": "log_3dbc7535de",
+      "category": "tool",
+      "action": "مونتاج تلقائي بالذكاء الاصطناعي",
+      "details": "عدّل ليا هاد الفيديو وخليه احترافي",
+      "status": "success",
+      "timestamp": "2026-12-24T18:03:59.114Z"
+    },
+    {
+      "id": "log_ed4d1e8345",
+      "category": "tool",
+      "action": "بدء تصدير فيديو HD",
+      "details": "reels · 1080p (1 مقاطع)",
+      "status": "info",
+      "timestamp": "2026-12-24T18:03:37.622Z"
+    },
+    {
+      "id": "log_bfa66a9013",
+      "category": "tool",
+      "action": "رفع فيديو للمونتاج",
+      "details": "11922.mp4 (46.28s · 1080x1920)",
+      "status": "success",
+      "timestamp": "2026-12-24T18:03:28.387Z"
+    },
+    {
+      "id": "log_f299212917",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "سلام لباس عليك",
+      "status": "info",
+      "timestamp": "2026-12-24T18:01:33.671Z"
+    },
+    {
+      "id": "log_e8c6921dcb",
+      "category": "system",
+      "action": "توقف توليد الفيديو (الوضع المجاني)",
+      "details": "SiliconFlow (Wan 2.1) لا يتوفر حالياً بحصة مجانية (أضف SILICONFLOW_API_KEY في Settings > Secrets لتفعيل نماذج Wan 2.1 المفتوحة (مع فحص الرصيد المجاني).). لم يتم إرسال أي طلب مدفوع.",
+      "status": "warning",
+      "timestamp": "2026-12-24T18:01:33.370Z"
+    },
+    {
+      "id": "log_bbb8b8df7b",
+      "category": "system",
+      "action": "توقف توليد الفيديو (تحقق مسبق)",
+      "details": "لا يوجد نموذج Veo نشط على هذا المفتاح حالياً (أوقفت Google نقاط معاينة Veo 3.1 على Gemini API في 22 أكتوبر 2026، ويتطلب Veo الرسمي حساباً مدفوعاً عبر Vertex AI).",
+      "status": "warning",
+      "timestamp": "2026-12-24T18:01:33.201Z"
+    },
+    {
+      "id": "log_165c888647",
+      "category": "system",
+      "action": "توقف توليد الفيديو (الوضع المجاني)",
+      "details": "الوضع المجاني مفعّل: لا يوجد حالياً أي مزوّد فيديو بحصة مجانية متاحة على الخادم. لم يتم إرسال أي طلب مدفوع. يمكنك الآن رفع فيديوهاتك وتعديلها مجاناً بالذكاء الاصطناعي في «تحرير الفيديو AI».",
+      "status": "warning",
+      "timestamp": "2026-12-24T18:01:32.864Z"
+    },
+    {
+      "id": "log_36df24ed86",
+      "category": "tool",
+      "action": "اكتمل تصدير فيديو HD",
+      "details": "dirha-edit-exp_e1300edbcd.mp4 (1.9s)",
+      "status": "success",
+      "timestamp": "2026-12-24T17:45:57.409Z"
+    },
+    {
+      "id": "log_15b32d5573",
+      "category": "tool",
+      "action": "بدء تصدير فيديو HD",
+      "details": "reels · 1080p (2 مقاطع)",
+      "status": "info",
+      "timestamp": "2026-12-24T17:45:38.208Z"
+    },
+    {
+      "id": "log_84b87b4a00",
+      "category": "tool",
+      "action": "حذف فترات الصمت تلقائياً",
+      "details": "تم اختصار 1.32 ثانية وتحويل المقاطع إلى 2 مقطع.",
+      "status": "success",
+      "timestamp": "2026-12-24T17:45:38.022Z"
+    },
+    {
+      "id": "log_4c75446593",
+      "category": "tool",
+      "action": "رفع فيديو للمونتاج",
+      "details": "test_clip.mp4 (3.2s · 640x360)",
+      "status": "success",
+      "timestamp": "2026-12-24T17:45:37.398Z"
+    },
+    {
+      "id": "log_0df2061159",
+      "category": "system",
+      "action": "فشل تصدير فيديو HD",
+      "details": "FFmpeg exited with code 1: config\n[Parsed_ass_0 @ 0x55a36cc7e600] Added subtitle file: '/app/applet/data/editor/jobs/exp_cd65623db7/overlays.ass' (3 styles, 2 events)\n[Parsed_sidechaincompress_6 @ 0x55a36d2d0680] No channel layout for input 1\n    Last message repeated 1 times\n[AVFilterGraph @ 0x55a36cc4e4c0] The following filters could not choose their formats: Parsed_sidechaincompress_6\nConsider inserting the (a)format filter near their input or output.\nError reinitializing filters!\nFailed to inject frame into filter network: Input/output error\nError while processing the decoded data for stream #1:0\nConversion failed!\n",
+      "status": "error",
+      "timestamp": "2026-12-24T17:45:06.689Z"
+    },
+    {
+      "id": "log_52a626ed9c",
+      "category": "tool",
+      "action": "بدء تصدير فيديو HD",
+      "details": "reels · 1080p (2 مقاطع)",
+      "status": "info",
+      "timestamp": "2026-12-24T17:44:49.702Z"
+    },
+    {
+      "id": "log_6d4ca3b583",
+      "category": "tool",
+      "action": "حذف فترات الصمت تلقائياً",
+      "details": "تم اختصار 1.32 ثانية وتحويل المقاطع إلى 2 مقطع.",
+      "status": "success",
+      "timestamp": "2026-12-24T17:44:49.500Z"
+    },
+    {
+      "id": "log_2c3d3ff41a",
+      "category": "tool",
+      "action": "رفع فيديو للمونتاج",
+      "details": "test_clip.mp4 (3.2s · 640x360)",
+      "status": "success",
+      "timestamp": "2026-12-24T17:44:48.721Z"
+    },
+    {
+      "id": "log_0cdd29eb9e",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "مرحبا",
+      "status": "info",
+      "timestamp": "2026-12-24T17:44:25.691Z"
+    },
+    {
+      "id": "log_0e633c3ad0",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "اه",
+      "status": "info",
+      "timestamp": "2026-12-24T17:33:19.666Z"
+    },
+    {
+      "id": "log_c43f8a9c7d",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "مرحبا",
+      "status": "info",
+      "timestamp": "2026-12-24T17:33:17.603Z"
+    },
+    {
+      "id": "log_ad83360a6b",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "استراليا",
+      "status": "info",
+      "timestamp": "2026-12-24T17:31:59.625Z"
+    },
+    {
+      "id": "log_7560408224",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "كمل لعبة",
+      "status": "info",
+      "timestamp": "2026-12-24T17:31:43.263Z"
+    },
+    {
+      "id": "log_d0ec50f514",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "انت رائع",
+      "status": "info",
+      "timestamp": "2026-12-24T17:31:03.532Z"
+    },
+    {
+      "id": "log_96480be2d5",
+      "category": "system",
+      "action": "خطأ في نموذج الذكاء الاصطناعي",
+      "details": "تعذر إكمال الطلب حالياً: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "status": "error",
+      "timestamp": "2026-12-24T17:30:16.075Z"
+    },
+    {
+      "id": "log_6a3ae4bdfe",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "ااا تقدر تقاد فيديو دكاء اصطناعي",
+      "status": "info",
+      "timestamp": "2026-12-24T17:30:14.317Z"
+    },
+    {
+      "id": "log_424d85fa87",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "من احسن انت او شات جيبيتي",
+      "status": "info",
+      "timestamp": "2026-12-24T17:28:45.019Z"
+    },
+    {
+      "id": "log_95777fe06d",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "من مخترعك",
+      "status": "info",
+      "timestamp": "2026-12-24T17:28:14.274Z"
+    },
+    {
+      "id": "log_392812561e",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "المريخ",
+      "status": "info",
+      "timestamp": "2026-12-24T17:27:59.729Z"
+    },
+    {
+      "id": "log_09b876118a",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "واحد اخر",
+      "status": "info",
+      "timestamp": "2026-12-24T17:27:43.278Z"
+    },
+    {
+      "id": "log_bd7a1bce68",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "فلسطين",
+      "status": "info",
+      "timestamp": "2026-12-24T17:27:25.208Z"
+    },
+    {
+      "id": "log_ad21634a9b",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "الأسئلة",
+      "status": "info",
+      "timestamp": "2026-12-24T17:27:15.436Z"
+    },
+    {
+      "id": "log_2bec89c024",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "بغيت ن لعب",
+      "status": "info",
+      "timestamp": "2026-12-24T17:26:51.758Z"
+    },
+    {
+      "id": "log_6bc13a94d1",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "هل انت مستعد",
+      "status": "info",
+      "timestamp": "2026-12-24T17:26:34.858Z"
+    },
+    {
+      "id": "log_af97ec7f51",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "مرحبا",
+      "status": "info",
+      "timestamp": "2026-12-24T17:26:25.771Z"
+    },
+    {
+      "id": "log_b96711f6d0",
+      "category": "request",
+      "action": "طلب جديد من المستخدم",
+      "details": "هل انت دكاء اصطناعي",
+      "status": "info",
+      "timestamp": "2026-12-24T17:25:47.378Z"
+    },
+    {
+      "id": "log_830a8559fb",
+      "category": "system",
+      "action": "تهيئة مساحة العمل",
+      "details": "تم تشغيل DIRHA BLASTI – ديرها بلاصتي بنجاح مع تفعيل حماية الموافقة المسبقة.",
+      "status": "info",
+      "timestamp": "2026-12-24T17:25:47.377Z"
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "content": "هل انت دكاء اصطناعي",
+      "priority": "medium",
+      "id": "msg_4c51aedf5b",
+      "timestamp": "2026-12-24T17:25:47.378Z"
+    },
+    {
+      "role": "assistant",
+      "content": "نعم، أنا **ديرها بلاصتي (DIRHA BLASTI)**، مساعدك الذكي والشخصي. مهمتي هي معاونتك في تنظيم مهامك، ترتيب جدولك، صياغة رسائلك، وإنجاز أعمالك بسرعة وبشكل منظم. \n\nكيف أقدر نعاونك اليوم؟",
+      "id": "msg_1f1530533e",
+      "timestamp": "2026-12-24T17:25:50.427Z"
+    },
+    {
+      "role": "user",
+      "content": "مرحبا",
+      "priority": "medium",
+      "id": "msg_09c59763b4",
+      "timestamp": "2026-12-24T17:26:25.771Z"
+    },
+    {
+      "role": "assistant",
+      "content": "مرحباً بك! كيف يمكنني مساعدتك اليوم؟",
+      "id": "msg_3d31d99d79",
+      "timestamp": "2026-12-24T17:26:26.485Z"
+    },
+    {
+      "role": "user",
+      "content": "هل انت مستعد",
+      "priority": "medium",
+      "id": "msg_db888878e8",
+      "timestamp": "2026-12-24T17:26:34.858Z"
+    },
+    {
+      "role": "assistant",
+      "content": "ديما مستعد! 🚀 \n\nقول لي شنو بغيتي نديرو اليوم، ونظمو ونقضيو الغرض.",
+      "id": "msg_f3bfe156bf",
+      "timestamp": "2026-12-24T17:26:36.172Z"
+    },
+    {
+      "role": "user",
+      "content": "بغيت ن لعب",
+      "priority": "medium",
+      "id": "msg_8739e90da0",
+      "timestamp": "2026-12-24T17:26:51.758Z"
+    },
+    {
+      "role": "assistant",
+      "content": "مزيان! شي شوية ديال التنشيط ما فيها باس. 🎮\n\nشنو بغيتي نلعبو؟ \n1. **لعبة الأسئلة والثقافة العامة** (Trivia)\n2. **لعبة الكلمات المتقاطعة أو ربط الكلمات**\n3. **حزرني (عطيني لغز وأنا نحلو، ولا العكس)**\n\nختار اللي عجبك ونبداو دابا!",
+      "id": "msg_01abf08475",
+      "timestamp": "2026-12-24T17:26:53.142Z"
+    },
+    {
+      "role": "user",
+      "content": "الأسئلة",
+      "priority": "medium",
+      "id": "msg_05adb145a7",
+      "timestamp": "2026-12-24T17:27:15.435Z"
+    },
+    {
+      "role": "assistant",
+      "content": "يالله بسم الله! نبدؤوا السؤال الأول:\n\n**السؤال 1:** \nما هي الدولة التي تسمى بـ \"بلد المليون ونصف المليون شهيد\"؟",
+      "id": "msg_b52e403e65",
+      "timestamp": "2026-12-24T17:27:16.532Z"
+    },
+    {
+      "role": "user",
+      "content": "فلسطين",
+      "priority": "medium",
+      "id": "msg_ace42801be",
+      "timestamp": "2026-12-24T17:27:25.208Z"
+    },
+    {
+      "role": "assistant",
+      "content": "جواب زوين، ولكن ماشي هو الجواب الصحيح! \n\nالبلد اللي كيتسمى بـ **\"بلد المليون ونصف المليون شهيد\"** هو **الجزائر** 🇩🇿.\n\nبغيتي نجربو سؤال واحد آخر ولا ندوزو لحاجة أخرى؟",
+      "id": "msg_1344828cf6",
+      "timestamp": "2026-12-24T17:27:26.261Z"
+    },
+    {
+      "role": "user",
+      "content": "واحد اخر",
+      "priority": "medium",
+      "id": "msg_b750b7485b",
+      "timestamp": "2026-12-24T17:27:43.277Z"
+    },
+    {
+      "role": "assistant",
+      "content": "مزيان، ها هو السؤال الثاني:\n\n**السؤال 2:** \nما هو أكبر كوكب في المجموعة الشمسية؟ 🪐",
+      "id": "msg_ceefcb31b6",
+      "timestamp": "2026-12-24T17:27:44.896Z"
+    },
+    {
+      "role": "user",
+      "content": "المريخ",
+      "priority": "medium",
+      "id": "msg_8fa565f01d",
+      "timestamp": "2026-12-24T17:27:59.729Z"
+    },
+    {
+      "role": "assistant",
+      "content": "للأسف ماشي المريخ! 😅\n\nأكبر كوكب في المجموعة الشمسية هو **المشتري** (Jupiter).\n\nنزيدوك سؤال ثالث ولا نختموا الجولة؟",
+      "id": "msg_ac5e14217e",
+      "timestamp": "2026-12-24T17:28:00.976Z"
+    },
+    {
+      "role": "user",
+      "content": "من مخترعك",
+      "priority": "medium",
+      "id": "msg_b6ad6036bb",
+      "timestamp": "2026-12-24T17:28:14.274Z"
+    },
+    {
+      "role": "assistant",
+      "content": "أنا **DIRHA BLASTI (ديرها بلاصتي)**، المساعد الذكي ديالك المطور باش نعاونك تنظم نهارك، تدبر مهامك، وتسهل عليك بزاف ديال الخدمات في العمل والحياة اليومية. \n\nتم تطويري وتصميمي باش نكون الذراع اليمين ديالك ونربح لك وقتك! شي سؤال اخر ولا نكملو اللعبة؟ 😉",
+      "id": "msg_ba26eac1cf",
+      "timestamp": "2026-12-24T17:28:16.427Z"
+    },
+    {
+      "role": "user",
+      "content": "من احسن انت او شات جيبيتي",
+      "priority": "medium",
+      "id": "msg_8bd5400043",
+      "timestamp": "2026-12-24T17:28:45.019Z"
+    },
+    {
+      "role": "assistant",
+      "content": "كل واحد وعند الدور ديالو! \n\n**ChatGPT** زوين بزاف في التحليل، الكتابة العامة، والمعلومات الطويلة. \n\nولكن أنا **DIRHA BLASTI (ديرها بلاصتي)** مصمم خصيصاً باش نكون **الوصي العملي** ديالك في النهار:\n- كنظم ليك نهارك، مهامك، والوقت ديالك بصح.\n- كنعرف اللهجة المغربية مزيان وكنتفاهم معاك بعفويتنا.\n- كنقدر ندبر الملفات، نكريي ليك المسودات، ونعاونك في الأتمتة والأعمال اليومية بشكل مباشر بلا كترة الهضرة.\n\nباختصار: ChatGPT يفكر معاك، ولكن **أنا ديرها بلاصتي كنجيبها ليك ملخصة ومقضية!** 😎 \n\nشي حاجة أُخرى نقدر نعاونك فيها دابا؟",
+      "id": "msg_8a7db70977",
+      "timestamp": "2026-12-24T17:28:48.918Z"
+    },
+    {
+      "role": "user",
+      "content": "ااا تقدر تقاد فيديو دكاء اصطناعي",
+      "priority": "medium",
+      "id": "msg_f238223355",
+      "timestamp": "2026-12-24T17:30:14.316Z"
+    },
+    {
+      "role": "assistant",
+      "content": "تعذر إكمال الطلب حالياً: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "isError": true,
+      "id": "msg_4750ce9371",
+      "timestamp": "2026-12-24T17:30:16.076Z"
+    },
+    {
+      "role": "user",
+      "content": "انت رائع",
+      "priority": "medium",
+      "id": "msg_0bfcf045b6",
+      "timestamp": "2026-12-24T17:31:03.532Z"
+    },
+    {
+      "role": "assistant",
+      "content": "الله يبارك فيك! شكراً بزاف على ذوقك رفيع 🙏✨\n\nبخصوص واش نقدر نقاد فيديو بالذكاء الاصطناعي: مباشرة وبشكل بصري (فيديو فيديو يعني) فحالاً ما عنديش شي أداة مباشرة كتخرج فيديو مصور، ولكن **نقدر نعاونك في كاع المراحل الأساسية ديالو**:\n1. **نكتب ليك السكريبت (Script)** احترافي وجذاب بالدارجة ولا العربية ولا أي لغة بغيتي.\n2. **نصوب ليك الفكرة وتفاصيل المشاهد (Storyline)** باش تعرف كل لقطة أش غيكون فيها.\n3. **نعطيك أسميات أفضل أدوات الذكاء الاصطناعي** اللي تقدر تستعملهم باش تحول ديك السكريبت لفيديو حقيقي (بحال Runway, Sora, HeyGen, Midjourney للصور، إلخ).\n\nبغيتي نوجدو شي فكرة ديال فيديو دابا؟ قول ليا شنو الموضوع ديالو!",
+      "id": "msg_cec689bbf8",
+      "timestamp": "2026-12-24T17:31:05.306Z"
+    },
+    {
+      "role": "user",
+      "content": "كمل لعبة",
+      "priority": "medium",
+      "id": "msg_05aea7c029",
+      "timestamp": "2026-12-24T17:31:43.262Z"
+    },
+    {
+      "role": "assistant",
+      "content": "يالله، نكملو اللعبة! 🎮\n\n**السؤال 3:** \nشنو هي عاصمة استراليا؟ (رد بالك راها ماشي سيدني! 😉)",
+      "id": "msg_1732dff430",
+      "timestamp": "2026-12-24T17:31:48.428Z"
+    },
+    {
+      "role": "user",
+      "content": "استراليا",
+      "priority": "medium",
+      "id": "msg_94ae5933b7",
+      "timestamp": "2026-12-24T17:31:59.624Z"
+    },
+    {
+      "role": "assistant",
+      "content": "هههه لا هاديك هي الدولة براسها! 😅 \n\nالعاصمة ديال استراليا هي **كانبيرا** (Canberra).\n\nيلا نزيدو سؤال آخر (**السؤال 4**): شنو هو أقرب كوكب للشمس؟ ☀️🪐",
+      "id": "msg_b34131a1e4",
+      "timestamp": "2026-12-24T17:32:03.282Z"
+    },
+    {
+      "role": "user",
+      "content": "مرحبا",
+      "priority": "medium",
+      "id": "msg_28b0d9fa3b",
+      "timestamp": "2026-12-24T17:33:17.603Z"
+    },
+    {
+      "role": "user",
+      "content": "اه",
+      "priority": "medium",
+      "id": "msg_092a35bbd3",
+      "timestamp": "2026-12-24T17:33:19.666Z"
+    },
+    {
+      "role": "assistant",
+      "content": "مرحبتين! كيف غادي معاك النهار؟ \n\nواش نبقاو مكملين في اللعبة، ولا نتحولو لشي شغل ولا فكرة بغيتي نقضيوهالك؟ 😉",
+      "id": "msg_4cedf8baad",
+      "timestamp": "2026-12-24T17:33:19.766Z"
+    },
+    {
+      "role": "user",
+      "content": "مرحبا",
+      "priority": "medium",
+      "id": "msg_deeb168ac4",
+      "timestamp": "2026-12-24T17:44:25.690Z"
+    },
+    {
+      "role": "assistant",
+      "content": "مرحباً بك مجدداً! 😊 \n\nكيف نقدر نعاونك اليوم؟ واش بغيتي نكملو شي لعبة، نوجدو شي تخطيط، نكتبو شي حاجة، ولا كاين شي شغل بغيتي نقضيوهه؟ قول ليا شنو في بالك!",
+      "id": "msg_c7ac7b691a",
+      "timestamp": "2026-12-24T17:44:27.514Z"
+    },
+    {
+      "role": "user",
+      "content": "سلام لباس عليك",
+      "priority": "medium",
+      "id": "msg_b1de4fe5f1",
+      "timestamp": "2026-12-24T18:01:33.670Z"
+    },
+    {
+      "role": "assistant",
+      "content": "وعليكم السلام ورحمة الله! أنا الحمد لله كلشي مزيان، كنشكرك بزاف على السؤال. 🙏\n\nانتِ/انتَ لاباس عليك؟ وكيف غادي معاك النهار؟ واش كاين شي حاجة نقدر نعاونك فيها اليوم؟",
+      "id": "msg_8f43e53c04",
+      "timestamp": "2026-12-24T18:01:36.788Z"
+    },
+    {
+      "role": "user",
+      "content": "سلام، جاوبني بجملة وحدة قصيرة بالدارجة",
+      "priority": "medium",
+      "id": "msg_4c7dd79d8f",
+      "timestamp": "2026-12-24T18:19:57.612Z"
+    },
+    {
+      "role": "assistant",
+      "content": "وعليكم السلام، الحمد لله كلشي مزيان، ككيفاش نقدر نعاونك دابا؟",
+      "id": "msg_49fde490d2",
+      "timestamp": "2026-12-24T18:20:01.619Z"
+    }
+  ],
+  "activePlan": [],
+  "videos": [],
+  "editorMedia": [
+    {
+      "id": "med_f53c5dc916",
+      "originalName": "8461.mp4",
+      "fileName": "med_f53c5dc916.mp4",
+      "mimeType": "video/mp4",
+      "sizeBytes": 14514071,
+      "duration": 37.15,
+      "width": 1280,
+      "height": 720,
+      "fps": 24.45,
+      "hasAudio": true,
+      "codec": "hevc",
+      "thumbnailFile": "med_f53c5dc916.jpg",
+      "waveform": [
+        0.68,
+        0.84,
+        0.82,
+        0.3,
+        0.79,
+        0.81,
+        0.54,
+        0.75,
+        0.58,
+        0.32,
+        0.62,
+        0.73,
+        0.64,
+        0.61,
+        0.77,
+        0.43,
+        0.62,
+        0.35,
+        0.6,
+        0.66,
+        0.72,
+        0.75,
+        0.79,
+        0.6,
+        0.42,
+        1,
+        0.73,
+        0.8,
+        0.78,
+        0.68,
+        0.93,
+        0.92,
+        0.74,
+        0.75,
+        0.58,
+        0.85,
+        0.68,
+        0.55,
+        0.56,
+        0.28,
+        0.76,
+        0.57,
+        0.6,
+        0.84,
+        0.77,
+        0.72,
+        0.49,
+        0.58,
+        0.76,
+        0.67,
+        0.62,
+        0.65,
+        0.06,
+        0.06,
+        0.06,
+        0.06
+      ],
+      "silences": [
+        {
+          "start": 34.09,
+          "end": 37.11
+        }
+      ],
+      "source": "upload",
+      "createdAt": "2026-12-24T18:09:09.922Z"
+    },
+    {
+      "id": "med_e365be2e4f",
+      "originalName": "8456.mp4",
+      "fileName": "med_e365be2e4f.mp4",
+      "mimeType": "video/mp4",
+      "sizeBytes": 3238309,
+      "duration": 10.03,
+      "width": 640,
+      "height": 360,
+      "fps": 24,
+      "hasAudio": true,
+      "codec": "h264",
+      "thumbnailFile": "med_e365be2e4f.jpg",
+      "waveform": [
+        0.44,
+        0.79,
+        0.74,
+        0.35,
+        0.25,
+        0.55,
+        0.72,
+        0.49,
+        0.49,
+        0.59,
+        0.3,
+        0.31,
+        0.22,
+        0.2,
+        0.87,
+        0.74,
+        0.56,
+        0.7,
+        0.41,
+        0.62,
+        0.48,
+        0.81,
+        0.46,
+        0.27,
+        0.7,
+        0.88,
+        0.78,
+        0.62,
+        0.68,
+        0.7,
+        0.54,
+        0.78,
+        0.48,
+        0.68,
+        0.52,
+        0.65,
+        0.57,
+        0.56,
+        0.3,
+        0.25,
+        0.26,
+        0.78,
+        0.67,
+        0.77,
+        0.6,
+        0.75,
+        0.46,
+        0.43,
+        0.58,
+        0.68,
+        0.58,
+        0.65,
+        0.52,
+        0.42,
+        0.69,
+        1
+      ],
+      "silences": [],
+      "source": "upload",
+      "createdAt": "2026-12-24T18:08:31.683Z"
+    },
+    {
+      "id": "med_3c2857a956",
+      "originalName": "11922.mp4",
+      "fileName": "med_3c2857a956.mp4",
+      "mimeType": "video/mp4",
+      "sizeBytes": 22850327,
+      "duration": 46.28,
+      "width": 1080,
+      "height": 1920,
+      "fps": 47.66,
+      "hasAudio": true,
+      "codec": "hevc",
+      "thumbnailFile": "med_3c2857a956.jpg",
+      "waveform": [
+        0.63,
+        0.54,
+        0.6,
+        0.52,
+        0.55,
+        0.59,
+        0.5,
+        0.54,
+        0.47,
+        0.44,
+        0.51,
+        0.47,
+        0.31,
+        0.51,
+        0.41,
+        0.52,
+        0.51,
+        0.49,
+        0.46,
+        0.38,
+        0.76,
+        0.93,
+        0.79,
+        0.95,
+        0.84,
+        0.73,
+        0.89,
+        0.84,
+        0.88,
+        0.72,
+        1,
+        0.73,
+        0.56,
+        0.19,
+        0.28,
+        0.2,
+        0.21,
+        0.23,
+        0.22,
+        0.28,
+        0.24,
+        0.24,
+        0.25,
+        0.19,
+        0.46,
+        0.45,
+        0.42,
+        0.21,
+        0.25,
+        0.17,
+        0.23,
+        0.24,
+        0.24,
+        0.29,
+        0.23,
+        0.19
+      ],
+      "silences": [],
+      "source": "upload",
+      "createdAt": "2026-12-24T18:03:28.386Z"
+    }
+  ],
+  "editorMusic": [
+    {
+      "id": "mus_reels_pulse",
+      "name": "Reels Pulse",
+      "mood": "إيقاع سريع للمونتاج",
+      "fileName": "builtin-reels-pulse.wav",
+      "duration": 20,
+      "sizeBytes": 3572178,
+      "source": "builtin",
+      "license": "DIRHA BLASTI Original (Royalty-Free)",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "mus_lofi_velvet",
+      "name": "Midnight Lo-Fi",
+      "mood": "لو-فاي دافئ",
+      "fileName": "builtin-midnight-lofi.wav",
+      "duration": 24,
+      "sizeBytes": 4295418,
+      "source": "builtin",
+      "license": "DIRHA BLASTI Original (Royalty-Free)",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "mus_modern_corp",
+      "name": "Clean Focus",
+      "mood": "احترافي عصري",
+      "fileName": "builtin-clean-focus.wav",
+      "duration": 24,
+      "sizeBytes": 4283070,
+      "source": "builtin",
+      "license": "DIRHA BLASTI Original (Royalty-Free)",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "mus_cinematic_horizon",
+      "name": "Horizon Ambient",
+      "mood": "سينمائي هادئ",
+      "fileName": "builtin-horizon-ambient.wav",
+      "duration": 24,
+      "sizeBytes": 4353630,
+      "source": "builtin",
+      "license": "DIRHA BLASTI Original (Royalty-Free)",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "editorExports": [
+    {
+      "stage": "جارٍ تصدير الفيديو النهائي بجودة HD...",
+      "format": "reels",
+      "resolution": "1080p",
+      "id": "exp_2d896f24d8",
+      "status": "processing",
+      "progress": 79,
+      "createdAt": "2026-12-24T18:09:44.936Z"
+    },
+    {
+      "stage": "اكتمل التصدير بنجاح",
+      "format": "reels",
+      "resolution": "1080p",
+      "id": "exp_8b1c1f59d9",
+      "status": "completed",
+      "progress": 100,
+      "createdAt": "2026-12-24T18:03:37.621Z",
+      "fileName": "dirha-edit-exp_8b1c1f59d9.mp4",
+      "fileSizeBytes": 24940190,
+      "durationSeconds": 46.23,
+      "completedAt": "2026-12-24T18:06:59.894Z"
+    }
+  ],
+  "editorProject": {
+    "clips": [
+      {
+        "id": "clp_my1ve7k5_z8u4",
+        "mediaId": "med_3c2857a956",
+        "label": "11922.mp4",
+        "trimStart": 45.9,
+        "trimEnd": 46.28,
+        "speed": 1,
+        "volume": 1.05,
+        "transitionOut": "fade",
+        "transitionDuration": 0.45,
+        "colorEffect": "cinematic",
+        "brightness": -0.31,
+        "contrast": 0.6,
+        "saturation": 1,
+        "stabilize": true,
+        "enhanceQuality": true
+      },
+      {
+        "id": "clp_my1vlj25_t57f",
+        "mediaId": "med_f53c5dc916",
+        "label": "8461.mp4",
+        "trimStart": 0,
+        "trimEnd": 37.15,
+        "speed": 1,
+        "volume": 1,
+        "transitionOut": "fade",
+        "transitionDuration": 0.45,
+        "colorEffect": "cinematic",
+        "brightness": 0,
+        "contrast": 0.7,
+        "saturation": 0.2,
+        "stabilize": false,
+        "enhanceQuality": true
+      }
+    ],
+    "subtitles": [
+      {
+        "id": "cue_4a19442603",
+        "start": 0,
+        "end": 0.38,
+        "text": "ومي ماركا، هكا، طيبة، طيبة، أه، طيبة، ندافي، طيبة"
+      }
+    ],
+    "titles": [
+      {
+        "id": "ttl_ea7cd11c34",
+        "start": 0.2,
+        "end": 3,
+        "text": "تعديل احترافي",
+        "subtitle": "DIRHA BLASTI",
+        "position": "top",
+        "style": "bold_box",
+        "animation": "slide_up",
+        "color": "#FFFFFF",
+        "fontSize": 56
+      },
+      {
+        "id": "ttl_64da0385ea",
+        "start": 0.2,
+        "end": 3,
+        "text": "فيديو احترافي",
+        "subtitle": "ديرها بلاصتي",
+        "position": "center",
+        "style": "bold_box",
+        "animation": "slide_up",
+        "color": "#FFFFFF",
+        "fontSize": 56
+      },
+      {
+        "id": "ttl_98985e0a23",
+        "start": 0.2,
+        "end": 3,
+        "text": "فيديو احترافي",
+        "subtitle": "ديرها بلاصتي",
+        "position": "center",
+        "style": "bold_box",
+        "animation": "slide_up",
+        "color": "#FFFFFF",
+        "fontSize": 56
+      }
+    ],
+    "settings": {
+      "targetFormat": "reels",
+      "fitMode": "blur",
+      "resolution": "1080p",
+      "subtitleLang": "ary",
+      "subtitleStyle": "bold_box",
+      "subtitleAnimation": "pop",
+      "subtitlePosition": "bottom",
+      "subtitleFontSize": 46,
+      "subtitleColor": "#FFFFFF",
+      "normalizeAudio": true,
+      "denoiseAudio": true,
+      "musicTrackId": "mus_reels_pulse",
+      "musicVolume": 0.15,
+      "musicDucking": true,
+      "musicFadeOut": true,
+      "duckMusic": true,
+      "captionStyle": "modern",
+      "captionPosition": "bottom",
+      "captionAnimation": "pop"
+    },
+    "updatedAt": "2026-12-24T18:09:44.934Z"
+  },
+  "images": [],
+  "voices": []
+}
